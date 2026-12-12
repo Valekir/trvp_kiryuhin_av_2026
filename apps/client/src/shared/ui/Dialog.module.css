@@ -1,0 +1,41 @@
+.dialog {
+	composes: surface from './Surface.module.css';
+	width: 412px;
+	padding: 24px;
+}
+
+.dialog::backdrop {
+	background: var(--backdrop);
+}
+
+.dialog form,
+.dialog label {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.dialog label {
+	gap: 6px;
+	font-weight: 700;
+}
+
+.dialog label input,
+.dialog label select {
+	font-weight: 500;
+}
+
+.dialog input:user-invalid {
+	border-color: var(--color-error);
+	outline-color: var(--color-error);
+}
+
+.dialog footer {
+	justify-content: flex-end;
+	flex-wrap: wrap;
+	margin-top: 6px;
+}
+
+.dialog footer > :nth-last-child(3) {
+	margin-right: auto;
+}

@@ -1,0 +1,51 @@
+.board {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(254px, 1fr));
+	grid-template-rows: auto 1fr;
+	gap: 16px;
+	overflow: auto;
+	min-height: 0;
+	flex: 1;
+	padding: 0 32px 32px;
+	overscroll-behavior: contain;
+	scroll-padding: 58px 32px 20px;
+	scrollbar-color: var(--color-contour) var(--color-paper);
+}
+
+.day {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	min-width: 0;
+}
+
+.headings {
+	position: sticky;
+	top: 0;
+	display: grid;
+	grid-column: 1/-1;
+	grid-template-columns: subgrid;
+	z-index: var(--z-raised);
+	background: var(--color-paper);
+}
+
+.headings header {
+	padding: 14px 4px 12px;
+	border-block: 1px solid var(--color-grid-strong);
+	justify-content: flex-start;
+}
+
+.headings h2 {
+	font-size: 18px;
+}
+
+.headings small {
+	font-variant-numeric: tabular-nums;
+}
+
+.add {
+	color: var(--color-muted);
+	background: transparent;
+	border: 1px dashed var(--color-grid-strong);
+	min-height: 44px;
+}

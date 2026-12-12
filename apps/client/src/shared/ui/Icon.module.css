@@ -1,0 +1,6 @@
+.icon {
+	display: inline-block;
+	flex: none;
+	mask: center / contain no-repeat;
+	background: currentColor;
+}

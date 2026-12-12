@@ -1,0 +1,7 @@
+button.button {
+	background: transparent;
+	border-color: transparent;
+	padding: 6px;
+	min-height: 32px;
+	min-width: 32px;
+}

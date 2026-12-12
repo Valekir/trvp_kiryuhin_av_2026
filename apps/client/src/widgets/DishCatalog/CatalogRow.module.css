@@ -1,0 +1,28 @@
+.catalogRow {
+	display: flex;
+	align-items: center;
+	gap: var(--space-xs);
+	padding: var(--space-xs);
+	border-radius: var(--radius-card);
+	font-weight: 700;
+	line-height: 1.35;
+	user-select: none;
+	cursor: grab;
+}
+
+.catalogRow:hover {
+	background: var(--color-paper-3);
+}
+
+.name {
+	flex: 1;
+	overflow-wrap: anywhere;
+}
+
+.catalogRow small {
+	display: block;
+}
+
+.catalogRow > :first-child {
+	color: var(--color-muted);
+}

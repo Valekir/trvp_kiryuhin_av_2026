@@ -1,0 +1,10 @@
+.icon {
+	width: 44px;
+	height: 44px;
+	display: grid;
+	place-items: center;
+	flex: none;
+	border-radius: var(--radius-card);
+	background: var(--color-paper-3);
+	color: var(--color-muted);
+}

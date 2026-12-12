@@ -1,0 +1,55 @@
+.snack,
+.error {
+	display: flex;
+	align-items: center;
+	gap: var(--space-xs);
+}
+
+.snack {
+	position: fixed;
+	left: 24px;
+	bottom: 24px;
+	z-index: var(--z-toast);
+	padding: 8px 10px 8px 18px;
+	background: var(--color-ink-2);
+	color: var(--color-sheet);
+	border-radius: var(--radius-card);
+	transition:
+		transform var(--dur-short) var(--ease-out),
+		opacity var(--dur-short) var(--ease-out);
+}
+
+.snack button {
+	border: 0;
+	background: transparent;
+	color: var(--color-accent);
+}
+
+.snack button:hover:not(:disabled) {
+	background: var(--color-ink);
+}
+
+.error {
+	justify-content: center;
+	height: 100vh;
+}
+
+.skeleton {
+	display: flex;
+	gap: 16px;
+	padding: 120px 32px;
+}
+
+.skeleton div {
+	flex: 1;
+	height: 380px;
+	background: var(--color-paper-3);
+	border-radius: var(--radius-entry);
+}
+
+@starting-style {
+	.snack {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+}

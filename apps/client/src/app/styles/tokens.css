@@ -1,0 +1,28 @@
+:root {
+	--color-paper: rgb(245 241 234);
+	--color-paper-3: rgb(233 228 217);
+	--color-sheet: rgb(254 253 250);
+	--color-ink: rgb(20 17 15);
+	--color-ink-2: rgb(44 40 37);
+	--color-muted: rgb(88 81 76);
+	--color-rule: rgb(219 215 206);
+	--color-grid-strong: rgb(211 205 193);
+	--color-contour: rgb(166 124 92);
+	--color-accent: rgb(239 139 123);
+	--color-accent-soft: rgb(255 225 218);
+	--color-focus: rgb(189 58 43);
+	--color-error: rgb(190 35 35);
+	--backdrop: rgb(20 17 15 / 35%);
+
+	--space-xs: 8px;
+	--panel: 344px;
+	--slot: 60px;
+	--radius-card: 10px;
+	--radius-entry: 14px;
+
+	--z-raised: 10;
+	--z-toast: 500;
+	--ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+	--dur-micro: 120ms;
+	--dur-short: 220ms;
+}

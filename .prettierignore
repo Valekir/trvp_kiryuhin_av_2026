@@ -1,0 +1,5 @@
+package-lock.json
+storage
+dist
+apps/server/migrations
+**/LICENSE*

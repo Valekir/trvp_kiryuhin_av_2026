@@ -1,0 +1,39 @@
+.workspace {
+	position: relative;
+	overflow: clip;
+}
+
+.sheet {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.workspace:has(> aside:not([inert])) .sheet {
+	margin-right: var(--panel);
+}
+
+.toolbar {
+	padding: 26px 32px 22px;
+	gap: 12px;
+}
+
+.toolbar nav {
+	margin-right: auto;
+	gap: 2px;
+}
+
+.toolbar nav button {
+	border-color: var(--color-grid-strong);
+	border-radius: 50%;
+	background: transparent;
+}
+
+.toolbar > button {
+	padding: 10px 16px;
+}
+
+.workspace:has(> aside:not([inert])) .catalogButton {
+	background: var(--color-accent-soft);
+	border-color: var(--color-accent);
+}

@@ -1,0 +1,25 @@
+.catalog {
+	position: absolute;
+	inset: 0 0 0 auto;
+	width: var(--panel);
+	padding: 24px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	background: var(--color-sheet);
+	border-left: 1px solid var(--color-rule);
+	transform: translateX(100%);
+	transition: transform var(--dur-short) var(--ease-out);
+}
+
+.catalog:not([inert]) {
+	transform: none;
+}
+
+.catalogList {
+	min-height: 0;
+	overflow: auto;
+	flex: 1;
+	margin: 0 -10px;
+	scrollbar-width: thin;
+}

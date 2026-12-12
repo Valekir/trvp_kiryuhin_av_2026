@@ -1,0 +1,6 @@
+.surface {
+	color: var(--color-ink);
+	border: 1px solid var(--color-rule);
+	background: var(--color-sheet);
+	border-radius: var(--radius-entry);
+}

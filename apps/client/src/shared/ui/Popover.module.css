@@ -1,0 +1,21 @@
+.popover {
+	composes: surface from './Surface.module.css';
+	position: fixed;
+	inset: auto;
+	width: 264px;
+	margin: 4px 0;
+	padding: 6px;
+	position-area: block-end span-inline-end;
+	position-try-fallbacks:
+		flip-block,
+		flip-inline,
+		flip-block flip-inline;
+}
+
+.popover button {
+	width: 100%;
+	border: none;
+	text-align: left;
+	justify-content: flex-start;
+	overflow-wrap: anywhere;
+}
